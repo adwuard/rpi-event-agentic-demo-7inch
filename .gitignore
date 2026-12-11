@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+*.swp
+*~
+
+# IDE metadata & sharing artifacts
+**/.tuyaopen/
+**/.share/
+**/.miniapp.bak.*/
+
+# Environment & secrets
+.env*
+
+# Build outputs
+source/embedded/.build/
+source/embedded/dist/
+
+# Real credentials (add the values to the ignored header, keep the .example)
+tuya_config_secrets.h
+
+# Tool logs
+tools/fonts/gen_fonts.log

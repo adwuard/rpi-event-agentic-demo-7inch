@@ -1,0 +1,36 @@
+{
+  "configurations": [
+    {
+      "name": "TuyaOpen",
+      "compileCommands": "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/compile_commands.json",
+      "includePath": [
+        "${workspaceFolder}/source/embedded/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/common/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_system/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_wifi/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_bluetooth/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_network/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_security/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_kv/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_cli/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_driver/uart",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/libcjson/cJSON",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/libtls/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/libhttp/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/libmqtt/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/liblvgl/v9",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/liblvgl/v9/lvgl",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/audio_player/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tal_image/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tuya_cloud_service/**",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/tuya_ai_service/**",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/src/peripherals/**/include",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/platform/LINUX/tuyaos/tuyaos_adapter/include/**",
+        "/Users/huare/TuyaOpenIDE/TuyaOpenSDK/boards/LINUX/**"
+      ],
+      "defines": [],
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}
